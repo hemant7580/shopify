@@ -1,0 +1,75 @@
+/* Swiper hero — matches VERDEN cream / charcoal / accent */
+.hero-swiper .swiper-pagination {
+  bottom: 5.25rem !important;
+  z-index: 20;
+}
+
+@media (min-width: 640px) {
+  .hero-swiper .swiper-pagination {
+    bottom: 4.75rem !important;
+  }
+}
+
+.hero-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: #edeae4;
+  opacity: 0.45;
+  transition: width 0.25s ease, opacity 0.25s ease;
+}
+
+.hero-swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+  width: 2rem;
+  border-radius: 9999px;
+  background: #edeae4;
+}
+
+.hero-swiper .swiper-button-prev,
+.hero-swiper .swiper-button-next {
+  color: #edeae4;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-top: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 1px solid rgba(237, 234, 228, 0.35);
+  border-radius: 9999px;
+  background: rgba(28, 28, 28, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.hero-swiper .swiper-button-prev:hover,
+.hero-swiper .swiper-button-next:hover {
+  background: rgba(28, 28, 28, 0.62);
+}
+
+.hero-swiper .swiper-button-prev::after,
+.hero-swiper .swiper-button-next::after {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.hero-swiper .swiper-button-prev {
+  left: 0.5rem;
+}
+
+.hero-swiper .swiper-button-next {
+  right: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .hero-swiper .swiper-button-prev {
+    left: 1.25rem;
+  }
+
+  .hero-swiper .swiper-button-next {
+    right: 1.25rem;
+  }
+
+  .hero-swiper .swiper-button-prev,
+  .hero-swiper .swiper-button-next {
+    width: 3rem;
+    height: 3rem;
+  }
+}
